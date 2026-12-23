@@ -1,0 +1,9 @@
+data/
+data_fake/
+results_fake/
+*.duckdb
+*.duckdb.wal
+results/backtest_predictions.csv
+venv/
+__pycache__/
+.DS_Store
