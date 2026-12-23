@@ -54,7 +54,7 @@ if FAKE:
     fake_data.make(DATA)
 for name in ("transactions_train.csv", "articles.csv"):
     if not os.path.exists(f"{DATA}/{name}"):
-        sys.exit(f"Missing {DATA}/{name}. See the README for the download steps.")
+        sys.exit(f"Missing {DATA}/{name}. See docs/setup.md for the download steps.")
 os.makedirs(OUT, exist_ok=True)
 
 # ---------- 1. load ----------
